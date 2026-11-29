@@ -1,0 +1,116 @@
+{
+    "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+    "info": {
+        "id": "743869",
+        "name": "Subway",
+        "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/9511f14a-a7f2-4667-99ec-872dad4a5919_743869.jpg",
+        "locality": "SECTOR 68",
+        "areaName": "VRS Mall",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+            "sandwich",
+            "Salads",
+            "wrap",
+            "Healthy Food"
+        ],
+        "avgRating": 4,
+        "parentId": "2",
+        "avgRatingString": "4.0",
+        "totalRatingsString": "2.4K+",
+        "sla": {
+            "deliveryTime": 18,
+            "lastMileTravel": 1.3,
+            "serviceability": "SERVICEABLE",
+            "slaString": "15-20 mins",
+            "lastMileTravelString": "1.3 km",
+            "iconType": "ICON_TYPE_EMPTY"
+        },
+        "availability": {
+            "nextCloseTime": "2026-11-07 00:00:00",
+            "opened": true
+        },
+        "badges": {
+            "imageBadges": [
+                {
+                    "imageId": "android/static-assets/icons/big_rx.png",
+                    "description": "bolt!"
+                },
+                {
+                    "imageId": "Health%20Hub/RX%20BADGE/BADGE2.png",
+                    "description": "Meals with high protein, low calorie and no added sugar"
+                },
+                {
+                    "imageId": "brand_cards/Badges%202026/79_Best%20in%20Subs%20&%20Sandwiches2026.png",
+                    "description": "Top-rated for Subs & Sandwiches, based on user votes."
+                }
+            ]
+        },
+        "isOpen": true,
+        "aggregatedDiscountInfoV2": {},
+        "type": "F",
+        "badgesV2": {
+            "entityBadges": {
+                "imageBased": {
+                    "badgeObject": [
+                        {
+                            "attributes": {
+                                "description": "bolt!",
+                                "imageId": "android/static-assets/icons/big_rx.png"
+                            }
+                        },
+                        {
+                            "attributes": {
+                                "description": "Meals with high protein, low calorie and no added sugar",
+                                "imageId": "Health%20Hub/RX%20BADGE/BADGE2.png",
+                                "theme": ""
+                            }
+                        },
+                        {
+                            "attributes": {
+                                "description": "Top-rated for Subs & Sandwiches, based on user votes.",
+                                "imageId": "brand_cards/Badges%202026/79_Best%20in%20Subs%20&%20Sandwiches2026.png",
+                                "theme": ""
+                            }
+                        }
+                    ]
+                },
+                "textBased": {},
+                "textExtendedBadges": {}
+            }
+        },
+        "orderabilityCommunication": {
+            "title": {},
+            "subTitle": {},
+            "message": {},
+            "customIcon": {},
+            "commsStyling": {}
+        },
+        "differentiatedUi": {
+            "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+            "differentiatedUiMediaDetails": {
+                "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                "lottie": {},
+                "video": {}
+            }
+        },
+        "reviewsSummary": {},
+        "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+        "restaurantOfferPresentationInfo": {},
+        "externalRatings": {
+            "aggregatedRating": {
+                "rating": "--"
+            }
+        },
+        "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+        "priceComparisonComms": {}
+    },
+    "analytics": {
+        "context": "seo-data-44c46503-cb4a-4559-ab78-cb207cac5704"
+    },
+    "cta": {
+        "link": "https://www.swiggy.com/city/chandigarh/subway-sector-68-vrs-mall-rest743869",
+        "text": "RESTAURANT_MENU",
+        "type": "WEBLINK"
+    },
+    "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+}
