@@ -19,3 +19,8 @@
 - HTTPs
 - Tree Shaking
 - Different dev and production bundles
+
+
+
+# NOTE:
+- In React we can put anything inside anything. For example we can put element inside element, element inside Component, Component inside Component any number of times.

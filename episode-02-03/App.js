@@ -11,7 +11,9 @@ const heading = React.createElement("h1",
 console.log(heading);
 
 // JSX(transpiled by "PARCEL" before it reaches the JS engine And that responsility is managed by Babel) => JS syntax which is easier to create React Elements
-// JSX is not a part of React, it is a part of the React ecosystem. JSX is a syntactic sugar for React.createElement() function. JSX is not HTML, it is a syntax extension for JavaScript. JSX is not mandatory to use React, but it is recommended to use JSX because it makes the code easier to read and write.
+// JSX is not a part of React, it is a part of the React ecosystem. JSX is a syntactic sugar for React.createElement() function. 
+// JSX is not HTML, it is a syntax extension for JavaScript. JSX is not mandatory to use React, 
+// but it is recommended to use JSX because it makes the code easier to read and write.
 
 
 // JSX => React.createElement => React Element - (JS object) => Rendered onto the DOM => it will become HTML Element
@@ -91,18 +93,17 @@ const Title = () => (
 
 
 
-// React element inside another React element
 
 const elem = (
     <span id="elem" className="elem">
-         React element inside another React element
+        React element inside another React element
     </span>
 );
 
 
 
 
-// React element inside component
+// React element inside another React element
 
 const title = (
     <div id="title-container">
