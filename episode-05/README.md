@@ -68,8 +68,8 @@
 - Whenever a state variable updates, React rerenders the Components.(imp)
 
 # How React Works?
-- When Something change on the UI it is known as Reconvciliation(It was introduced in React 16).
-- It uses Reconciliation Algorithm (It is also known as React Fibre?)
+- When Something change on the UI it is known as Reconciliation(It was introduced in React 16).
+- It uses Reconciliation Algorithm (It is also known as React Fibre)
   - React Creates Virtual DOM(It is just a representation of an actual DOM) of original UI.
   - Virtual DOM is nothing but a normal javaScript Object.
 
